@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Probability and Statistics Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="nav-left">
+        <h1>Probability and Statistics Portfolio</h1>
+    </div>
+
+    <nav class="nav-menu">
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+            <button class="dropbtn">Chapters ▾</button>
+            <div class="dropdown-content">
+                <a href="chapters/chapter1.html">Chapter 1 – Description of Data</a>
+                <a href="chapters/chapter2.html">Chapter 2 – Probability</a>
+                <a href="chapters/chapter3.html">Chapter 3 – Random Variables</a>
+                <a href="chapters/chapter4.html">Chapter 4 – Statistical Inference</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn">Lab ▾</button>
+            <div class="dropdown-content">
+                <a href="lab/lab.html#lab1">Lab 1</a>
+                <a href="lab/lab.html#lab2">Lab 2</a>
+                <a href="lab/lab.html#lab3">Lab 3</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- HEADER IMAGE -->
+<section class="hero">
+    <div class="hero-overlay">
+        <h2>Welcome</h2>
+        <p>This is portfolio showcasing concepts, chapters, and laboratory work</p>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+    <h2>About Me</h2>
+    <div class="card-container">
+        <div class="card">
+            <p>My name is Abhijit R Hosamani and I am currently  a 2nd  Year Computer Science(AI) student at  KLE TECHNOLOGICAL UNIVERSITY,  BVB campus, located in Hubli, Karnataka.
+
+From a young age, I have been fascinated by technology and it's ability  to  shape the world around  us. This passion led me to pursue a career in software  development, where i am to create  innovative solutions that solve real-world problems and improve lives.
+
+At the core of my journey lies a curiosity to learn and grow in areas like programming, problem-solving, and software engineering principles. I am eager to explore cutting- edge technologies and collaborate with like-minded individuals to achieve my goals.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- COURSE -->
+<section class="section">
+    <h2>Course Details</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Probability and Statistics</h3>
+            <p>
+                <strong>Course Code:</strong> 25EMAB233<br>
+                <strong>Faculty:</strong> DR.GURURAJ BHADRI, KLE TECNOLOGICAL UNIVERSITY
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- GOALS -->
+<section class="section">
+    <h2>Goals Achieved</h2>
+    <div class="card-container">
+        <div class="card">
+            <h3>Course Outcome Summary</h3>
+            <p>
+                • Strong understanding of descriptive statistics and visualization.<br>
+                • Applied probability laws and distributions.<br>
+                • Practical experience with hypothesis testing and inference.<br>
+                • Improved analytical and data-driven skills.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- CHAPTERS CAROUSEL -->
+<section class="section">
+    <h2>Course Chapters</h2>
+
+    <div class="carousel-wrapper">
+        <button class="nav-btn left" onclick="scrollCarousel(-1)">&#10094;</button>
+
+        <div class="horizontal-scroll" id="chapterCarousel">
+
+            <div class="card chapter-card"
+                 style="background-image:url('images/chapter1.png')"
+                 onclick="goTo('chapters/chapter1.html')">
+                <div class="overlay">
+                    <h3>Chapter 1</h3>
+                    <p>what is Data?, Type of Variables, mean, weighted mean, median, mode, Quartiles, Variance, 
+Coefficient of variation, skewness, Histogram, Box plots.</p>
+                </div>
+            </div>
+
+            <div class="card chapter-card"
+                 style="background-image:url('images/chapter2.jpg')"
+                 onclick="goTo('chapters/chapter2.html')">
+                <div class="overlay">
+                    <h3>Chapter 2</h3>
+                    <p>Definition, Interpretation of probability value, addition rule, multiplication rule, Bayes’ rule. </p>
+                </div>
+            </div>
+
+            <div class="card chapter-card"
+                 style="background-image:url('images/chapter3.jpg')"
+                 onclick="goTo('chapters/chapter3.html')">
+                <div class="overlay">
+                    <h3>Chapter 3</h3>
+                    <p>Random variables, simple Examples, Discrete and continuous random variables; Theoretical 
+distributions: Binomial, Poisson, Normal.</p>
+                </div>
+            </div>
+
+            <div class="card chapter-card"
+                 style="background-image:url('images/chapter4.jpg')"
+                 onclick="goTo('chapters/chapter4.html')">
+                <div class="overlay">
+                    <h3>Chapter 4</h3>
+                    <p>Basic terminologies of testing hypothesis, Confidence interval, Sample size determination, Hypothesis 
+test for proportions, means (single and differences).</p>
+                </div>
+            </div>
+        </div>
+
+        <button class="nav-btn right" onclick="scrollCarousel(1)">&#10095;</button>
+    </div>
+
+    <div class="dots" id="carouselDots"></div>
+</section>
+
+<!-- LAB -->
+<section class="section">
+    <h2>Lab</h2>
+
+    <div class="card-container">
+
+        <!-- LAB ESSENTIALS CARD -->
+        <div class="card">
+            <h3>Lab purposes</h3>
+            <p>
+Purpose of the Lab
+
+The lab is designed to bridge theory and real-world data analysis using Python. Students learn how to:<br>
+
+1.Handle real datasets.<br>
+
+2.Visualize data<br>
+
+3.Apply probability distributions<br>
+
+4.Perform hypothesis testing<br>
+
+5.Interpret statistical results
+            </p>
+        </div>
+
+        <!-- LABORATORY CARD -->
+        <div class="card lab-card" onclick="goTo('lab/lab.html')">
+            <h3>Probability & Statistics Lab</h3>
+            <p>click to view lab notes..!</p>
+        </div>
+
+    </div>
+</section>
+
+
+<footer>
+    © 2025 Probability and Statistics Portfolio
+</footer>
+
+<script>
+const carousel = document.getElementById("chapterCarousel");
+const cards = document.querySelectorAll(".chapter-card");
+const dotsContainer = document.getElementById("carouselDots");
+let currentIndex = 0;
+
+cards.forEach((_, i) => {
+    const dot = document.createElement("span");
+    dot.onclick = () => goToSlide(i);
+    dotsContainer.appendChild(dot);
+});
+updateDots();
+
+function scrollCarousel(dir) {
+    currentIndex = Math.max(0, Math.min(cards.length - 1, currentIndex + dir));
+    goToSlide(currentIndex);
+}
+
+function goToSlide(i) {
+    cards[i].scrollIntoView({ behavior: "smooth", inline: "center" });
+    currentIndex = i;
+    updateDots();
+}
+
+function updateDots() {
+    [...dotsContainer.children].forEach((d, i) =>
+        d.classList.toggle("active", i === currentIndex)
+    );
+}
+
+carousel.addEventListener("scroll", () => {
+    cards.forEach(card => {
+        const rect = card.getBoundingClientRect();
+        const offset = rect.left / window.innerWidth * 40;
+        card.style.backgroundPosition = `${50 - offset}% center`;
+    });
+});
+
+function goTo(page) {
+    window.location.href = page;
+}
+</script>
+
+</body>
+</html>
